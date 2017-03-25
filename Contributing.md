@@ -1,5 +1,3 @@
-# Contribute to Alarmify
-
 _Want to help build Alarmify?_
 
 Please ***thoroughly*** read this guide.
