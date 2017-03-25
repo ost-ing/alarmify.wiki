@@ -2,7 +2,7 @@
 
 _Want to help build Alarmify?_
 
-Please ***throughly*** read this guide.
+Please ***thoroughly*** read this guide.
 
 ### Join the contributors
 
